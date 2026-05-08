@@ -1,14 +1,14 @@
 [submodule "googletest"]
 	path = googletest
-	url = https://github.com/google/googletest
+	url = git@github.com:tencentmalos/googletest.git
 [submodule "cmake/sanitizers-cmake"]
 	path = cmake/sanitizers-cmake
-	url = https://github.com/arsenm/sanitizers-cmake
+	url = git@github.com:tencentmalos/sanitizers-cmake.git
 [submodule "src/cubeb-coreaudio-rs"]
 	path = src/cubeb-coreaudio-rs
-	url = https://github.com/mozilla/cubeb-coreaudio-rs
+	url = git@github.com:tencentmalos/cubeb-coreaudio-rs.git
 	branch = trailblazer
 [submodule "src/cubeb-pulse-rs"]
 	path = src/cubeb-pulse-rs
-	url = https://github.com/mozilla/cubeb-pulse-rs
+	url = git@github.com:tencentmalos/cubeb-pulse-rs.git
 	branch = dev
