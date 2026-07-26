@@ -1,6 +1,6 @@
 [submodule "googletest"]
 	path = googletest
-	url = https://github.com/google/googletest
+	url = git@github.com:tencentmalos/googletest.git
 [submodule "cmake/sanitizers-cmake"]
 	path = cmake/sanitizers-cmake
-	url = https://github.com/arsenm/sanitizers-cmake
+	url = git@github.com:tencentmalos/sanitizers-cmake.git
